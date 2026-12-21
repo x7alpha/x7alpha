@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "login": "x7alpha",
+  "seed": "#1A75FF",
+  "seedFromAvatar": false,
+  "scheme": "fidelity",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "wave",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "buttons"
+  ],
+  "hidden": [
+    "stack",
+    "projects",
+    "stats",
+    "streak"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "x7alpha",
+    "subtitle": "I check various sources, as I’m very curious and love trying new things!",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Rostov-on-Don"
+      },
+      {
+        "icon": "brand:discord",
+        "label": "@x7alpha_"
+      },
+      {
+        "icon": "brand:telegram",
+        "label": "@bsodix"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Name:  @7alpha (she/her)"
+      },
+      {
+        "icon": "location_on",
+        "label": "Identity: Russian"
+      },
+      {
+        "icon": "school",
+        "label": "Age: ?? y.o"
+      },
+      {
+        "icon": "favorite",
+        "label": "Friendly, but has few friends."
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [
+      "pixel-garden",
+      "tiny-weather",
+      "echo-bot",
+      "dotfiles"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/bsodix"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/x7alpha_"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My guns.lol",
+        "url": "https://guns.lol/7alpha",
+        "style": "filled"
+      },
+      {
+        "icon": "brand:roblox",
+        "label": "Roblox Profile",
+        "url": "https://www.roblox.com/users/1943934343/profile",
+        "style": "tonal"
+      }
+    ]
+  }
+}
