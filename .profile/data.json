@@ -1,5 +1,5 @@
 {
- "key": "6a748235",
+ "key": "deb4cdf5",
  "stars": 0,
  "contributions": 3,
  "repos": 1,
@@ -94,16 +94,20 @@
    {
     "c": 0,
     "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 1
  },
  "pins": [],
